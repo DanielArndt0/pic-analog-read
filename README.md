@@ -2,25 +2,11 @@
 
 ADC reading example for the **PIC16F877A** using **MikroC PRO**.
 
-## Overview
-
-This repository contains a simple and didactic example of **analog-to-digital conversion (ADC)** on the `PIC16F877A`.  
-The project provides a custom ADC library with initialization and reading routines for analog channels **AN0 to AN7**.
-
-It is intended as a basic embedded systems example for students, hobbyists, and developers working with **PIC microcontrollers**.
-
 ## Platform and Development Environment
 
 - **Microcontroller:** `PIC16F877A`
 - **Language:** `C`
 - **IDE:** `MikroC PRO v7.2.0`
-
-## Project Files
-
-- `src/main.c` — example application using the ADC library
-- `src/adc.c` — ADC implementation
-- `src/adc.h` — ADC public interface
-- `docs/pic16f877a.pdf` — PIC16F877A documentation
 
 ## Features
 
@@ -96,8 +82,3 @@ For invalid channels, the function returns:
 
 - `ADC_INVALID_CHANNEL`
 
-## Author
-
-[**Daniel Gier Arndt**](https://github.com/DanielArndt0)
-
-This project is a small embedded systems study/example repository focused on ADC reading with the `PIC16F877A`.
