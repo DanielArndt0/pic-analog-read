@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [mcc-embedded/pic-adc](https://github.com/mcc-embedded/pic-adc). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # Analog read for PIC
 
 ADC reading example for the **PIC16F877A** using **MikroC PRO**.
